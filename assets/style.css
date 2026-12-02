@@ -123,3 +123,8 @@ footer a{color:var(--muted)}
 .photo-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0}
 .photo-pair .photo img{max-height:none}
 @media (max-width:520px){.photo-pair{grid-template-columns:1fr}}
+.sample{display:grid;gap:10px;background:var(--accent-soft);border-left:3px solid var(--accent);padding:16px 18px;margin:1.5rem 0}
+.sample b{font-size:1.02rem}
+.sample p{margin:0;color:var(--muted);font-size:.92rem}
+.sample audio{width:100%;max-width:520px}
+.sample .links{font-size:.9rem}
