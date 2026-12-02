@@ -31,6 +31,7 @@ PINS = {
     "/natural-white-noise-real-water/": ("mossy-pipe-setup", "Noise made from real water, not generated"),
     "/rain-sounds-for-sleeping/": ("ile-alatau-spruce-slope", "Real rain, recorded by Andrey"),
     "/stereo-balance-sleep-sounds/": ("andrey-zoom-h5-hands", "Brook leaned 3.5 dB left: we fixed it"),
+    "/what-color-noise-is-water/": ("ile-alatau-mountain-stream", "Not pink, not brown: water measured"),
 }
 # Bump when a page's pin image changes: Pinterest only publishes items with a
 # new <guid>, so a new version makes it post the fresh pin (old pin stays).
