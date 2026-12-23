@@ -34,6 +34,7 @@ PINS = {
     "/what-color-noise-is-water/": ("ile-alatau-mountain-stream", "Not pink, not brown: water measured"),
     "/water-vs-brown-noise/": ("big-almaty-stone-moss", "Brook 0.31 dB vs brown noise 0.48 dB"),
     "/white-pink-brown-noise-vs-water-tinnitus/": ("gorge-waterfall-foam", "Brook 0.31, brown 0.48, white 0.62, pink 1.03 dB"),
+    "/lake-wave-sounds-for-sleep/": ("kapchagay-lake-waves", "Lake waves vary 5.55 dB, a brook 0.31"),
 }
 # Bump when a page's pin image changes: Pinterest only publishes items with a
 # new <guid>, so a new version makes it post the fresh pin (old pin stays).
